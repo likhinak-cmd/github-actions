@@ -1,5 +1,5 @@
 #Fruit list...
-fruits = ["apple", "banana", "cherry"]
+fruits = ["apple", "banana", "cherry"];
 
 for fruit in fruits:
     print(f"I like {fruit}s")
