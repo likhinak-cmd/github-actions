@@ -1,4 +1,4 @@
-#Fruit list.
+#Fruit list...
 fruits = ["apple", "banana", "cherry"]
 
 for fruit in fruits:
