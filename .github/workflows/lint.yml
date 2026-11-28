@@ -1,0 +1,18 @@
+# Whenever someone changes the python code 
+# The linter will check syntax, format, indentation is correct or not
+
+name: AutoLinter
+on: 
+  push:  
+    paths: "*.py"
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: chekcout the code
+        uses: action/checkout@v7
+      # this step will install checkout tool
+      - name: Install Linter
+        run: pip install ruff
+      
