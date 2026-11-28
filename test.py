@@ -1,5 +1,5 @@
 #Fruit list...
 fruits = ["apple", "banana", "cherry"]
 
-forq fruit in fruits:
+for fruit in fruits:
     print(f"I like {fruit}s")
